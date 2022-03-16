@@ -1,0 +1,1 @@
+Que cuando un mueble está dañado o que una persona quiere hacer un mueble con su diseño y medidas les queda muy lejos, es muy incomodo transportarlo si es para renovarlo, y pocas empresas producen a medida y gusto del cliente, es decir, no tienen este servicio, tarda muchos días, aparte del costo y transporte de este son muy elevados y complejos 
