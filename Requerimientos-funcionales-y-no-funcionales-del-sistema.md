@@ -1,11 +1,11 @@
 ## Requerimientos funcionales del sistema
-1. El usuario debe crear una cuenta con lo siguiente
-   Dirección de correo electrónico,
-   Asociar un método de pago digital: tarjeta débito, credito etc...,
-   Usar la ubicación del dispositivo para estimar la fecha y hora de llegada del producto.
+1. Permitir al usuario crear una cuenta.
+1. Permitir realizar pagos en línea.
+   
 1.  Permitir a los clientes registrar un servicio sobre muebles.
 1.  El Sistema debe permitir registrar preguntas que formula el usuario al fabricante.
-1.  Permir registrar beneficios para clientes frecuentes.
+1.  Permitir registrar beneficios para clientes frecuentes.
+1. Mostrar catalogo de los productos en venta
 
 ## Requerimientos no funcionales del sistema 
 1.  La imagen del sitio web y aplicativo móvil deben ser sencillas y minimalistas
