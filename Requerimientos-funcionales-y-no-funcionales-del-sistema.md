@@ -13,5 +13,5 @@ Requerimientos no funcionales del sistema
 1.  La imagen del sitio web y aplicativo móvil deben ser sencillas y minimalistas
 1.  La empresa debe tener un logo fácilmente reconocible y un nombre llamativo y fácil de recordar
 1.  La aplicación y sitio web deben tener un modo oscuro
-1.  Anuncios dirigidos específicamente a posibles compradores
+1.  Anuncios dirigidos específicamente a posibles compradores, usando redes sociales
 1.  Recomendaciones al cliente según lo que ha buscado en la página o aplicación y lo que ha comprado
