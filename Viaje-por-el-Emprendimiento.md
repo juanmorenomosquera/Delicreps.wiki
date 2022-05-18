@@ -5,4 +5,4 @@ Como seres humanos, tenemos sueños y retos que nutrimos a través de nuestras e
 Este viaje le permite ampliar sus horizontes a través de actitudes emprededoras. Así mismo, contribuye con el desarrollo de competencias básicas y ciudadanas para el enriquecimiento personal, teniendo en cuenta: las relaciones interpersonales, el trabajo en equipo, la creatividad, la innovación, el comportamiento autoregulado, el desarrollo flexible, la visión de futuro, las ideas del futuro  
 
 
-        
+       
