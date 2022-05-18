@@ -1,3 +1,4 @@
 
-![Untitled Diagram-Page-1 drawio (1)](https://user-images.githubusercontent.com/97986362/168854687-88e16dd5-e2c1-4015-87a6-c95dbf478594.png)
+
+![diagramas v(2)](https://user-images.githubusercontent.com/97986362/169074124-67b354e1-fb5a-4fca-acd2-fd66ac9b2ee7.png)
 
