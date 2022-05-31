@@ -4,5 +4,5 @@
  Por: Juan Diego Moreno, Ricardo Casas Pérez <br>
  Colegio: Fé y Alegría Aures
 
-![peepo buisness](https://user-images.githubusercontent.com/97986362/171181960-86599674-a4d8-47b2-8917-f43a880328cf.jpg)
+![peepo based](https://user-images.githubusercontent.com/97986362/171183379-102e47b5-406f-46f6-b5ba-132c2ec5946d.jpg)
 
