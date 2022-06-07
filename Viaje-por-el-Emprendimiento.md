@@ -1,6 +1,5 @@
 
-![nice dick bro](https://user-images.githubusercontent.com/97986362/171183769-00d47d13-36db-4c18-8140-b05c3ab13533.jpg)
-
+![cat_caviar](https://user-images.githubusercontent.com/97986362/172385513-33bb2c3f-31a7-48f8-bb01-f0ec9759f4d8.jpg)
  
 Como seres humanos, tenemos sueños y retos que nutrimos a través de nuestras experiencias diarias y las metas que nos proponemos. para ello, podemos desarrollar competencias que nos permiten emprender viajes que nos conducen hacia dichos logros.
 
