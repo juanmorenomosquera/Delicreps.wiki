@@ -1,3 +1,2 @@
 #   Os melhores móveis de Medellín
-![PepeLaugh](https://user-images.githubusercontent.com/97986362/164044191-b75a3678-4c13-4a0b-bd06-62fe4a5e0053.jpg)
-n
+![Os melhores movés de Medellín (1)](https://user-images.githubusercontent.com/97986362/199250828-e8a7678f-7965-43f5-8895-12bd629d5327.png)
