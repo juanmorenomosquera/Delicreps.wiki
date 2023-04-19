@@ -1,5 +1,4 @@
-Que cuando una persona tiene un mueble que está dañado o quiere hacer un mueble con su diseño y medidas les queda muy lejos, es muy incomodo transportarlo si es para renovarlo, y pocas empresas producen a medida y gusto del cliente, es decir, no tienen este servicio, tarda muchos días, aparte del costo y transporte de este son muy elevados y complejos.
-Con esta propuesta se pretende también darle una segunda vida a los muebles usados, contribuyendo al consumo responsable de los recursos naturales.
+Actualmente en el sector de aures, las personas no tienen acceso a tal deliciosa comida como lo son los creps; y al momento de intentar conseguirlos, se encuentran con el problema de la lejanía del local y la calidad misma del producto; es por esto que aquí vemos una oportunidad de negocio por la naturaleza misma del crep, el cual suele ser muy dulce, y por lo que se sabe, el azucar genera adicción, así que se podría explotar esa misma adicción para tener una fuente de ingresos constante.
 
 
 ![yo](https://user-images.githubusercontent.com/97986362/171179955-9ea270b7-423c-48b1-8a7a-19558b8a63b8.jpg)
