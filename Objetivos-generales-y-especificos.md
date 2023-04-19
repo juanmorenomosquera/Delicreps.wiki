@@ -1,6 +1,6 @@
 **Objetivos**
 ## Objetivo general
-* Brindar una mejor y mas cómoda experiencia a la hora de comprar muebles además solucionar el problemas de movilidad, calidad y simpleza a la hora de adquirir un mueble o arreglarlo y personalizarlo.
+* Brindar una mejor y mas cómoda experiencia a la hora del consumo económico de postres en el sector de Aures.
  
 ## **Objetivos específicos**
 1. Investigar investigar el mercado de fabricación de muebles en Medellín 
